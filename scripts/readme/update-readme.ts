@@ -6,7 +6,7 @@ if (!ACCESS_TOKEN) {
   throw new Error("Missing ACCESS_TOKEN environment variable.")
 }
 
-const USERNAME = "neiforfaen"
+const USERNAME = "xkjr"
 // GraphQL node id for USERNAME (databaseId 180103988)
 const OWNER_ID = "U_kgDOCrwrNA"
 const HEADERS: Record<string, string> = {
